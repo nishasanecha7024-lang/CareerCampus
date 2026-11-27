@@ -1,0 +1,17 @@
+
+career,skill,target_level,importance
+Data Analyst,Python,3,5
+Data Analyst,SQL,4,5
+Data Analyst,Statistics,3,4
+Data Analyst,Machine Learning,2,2
+Data Analyst,Data Visualization,4,5
+Data Scientist,Python,4,5
+Data Scientist,SQL,4,4
+Data Scientist,Statistics,4,5
+Data Scientist,Machine Learning,4,5
+Data Scientist,Data Visualization,3,3
+ML Engineer,Python,4,5
+ML Engineer,SQL,3,3
+ML Engineer,Statistics,3,4
+ML Engineer,Machine Learning,5,5
+ML Engineer,Data Visualization,2,2
